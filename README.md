@@ -2,10 +2,10 @@
 
 This notebook compares three machine-learning techniques for detecting Parkinson's disease (PD) from keystroke timing, on two datasets.
 
-| | **SVR ensemble** (7 nQi features) | **Random forest** | **2D CNN** (GEN-ASYM-NET) |
-|---|---|---|---|
-| **MIT in-clinic dataset** (CS1PD + CS2PD, 85 subjects) | 3.1 | 4.1, 4.2 | 5.1 | DOWNLOAD: https://physionet.org/content/nqmitcsxpd/1.0.0/ |
-| **Tappy longitudinal dataset** | 3.2 | 4.3, 4.4 | 5.2 | DOWNLOAD: https://physionet.org/content/tappy/1.0.0/ |
+| | **SVR ensemble** (7 nQi features) | **Random forest** | **2D CNN** (GEN-ASYM-NET) | **Dataset** |
+|---|---|---|---|---|
+| **MIT in-clinic dataset** (CS1PD + CS2PD, 85 subjects) | 3.1 | 4.1, 4.2 | 5.1 | [Download MIT dataset](https://physionet.org/content/nqmitcsxpd/1.0.0/) |
+| **Tappy longitudinal dataset** | 3.2 | 4.3, 4.4 | 5.2 | [Download Tappy dataset](https://physionet.org/content/tappy/1.0.0/) |
 
 **References followed:** Giancardo et al., *Sci Rep* 2016 (nQi score and the MIT data), Adams et al. (27 hold/latency features), Tripathi et al., *IEEE TBME* 2023 (CNN, cleaning bounds).
 
